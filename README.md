@@ -95,6 +95,7 @@ _Note: for an OS specific tool, please do your best to mark with `OSX/WIN/*NIX/L
 *Tools to document your project*
 
 * [Log4brains](https://github.com/thomvaill/log4brains) - Docs-as-code knowledge base to manage Architecture Decision Records (ADR) for your project and publish them automatically as a static website.
+* [MerPlant](https://merplant.xyz) - Offline Mermaid, PlantUML and Graphviz diagram editor for iPhone, iPad and Mac `/OSX/`
 
 
 ## Dotfiles
